@@ -25,7 +25,7 @@ public partial class CharacterDetailsPageModel : BasePageModel
         _id = id;
         var character = await DataService.Instance.Client.GetCharacterAsync(_id);
         ImageUrl = character.Image.LargeImageUrl;
-        Name = character.Name.PreferredName;
+        Name = character.Name.UserPreferred;
         Favorites = "❤️ " + character.Favorites;
         Description = Markdown.ToHtml(character.Description ?? "No description provided.");
         Gender = character.Gender ?? "Unknown";
