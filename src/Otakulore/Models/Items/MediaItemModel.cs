@@ -1,4 +1,4 @@
-﻿using AniListNet.Objects;
+using AniListNet.Objects;
 using CommunityToolkit.Mvvm.Input;
 using Humanizer;
 using Otakulore.Pages;

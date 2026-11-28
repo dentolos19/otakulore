@@ -1,4 +1,4 @@
-﻿using System.Collections.ObjectModel;
+using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using Otakulore.Pages;
@@ -28,17 +28,17 @@ public partial class SearchProviderPageModel : BasePageModel
         switch (args)
         {
             case string query:
-            {
-                if (ParentPage is SearchProviderPage page)
-                    page.SearchBox.Text = query;
-                SearchCommand.Execute(query);
-                await ParentPage.DisplayAlert(
-                    "Otakulore",
-                    "Sometimes you need to change the title a bit in order to find what you are looking for.",
-                    "Close"
-                );
-                break;
-            }
+                {
+                    if (ParentPage is SearchProviderPage page)
+                        page.SearchBox.Text = query;
+                    SearchCommand.Execute(query);
+                    await ParentPage.DisplayAlert(
+                        "Otakulore",
+                        "Sometimes you need to change the title a bit in order to find what you are looking for.",
+                        "Close"
+                    );
+                    break;
+                }
             case IProvider provider:
                 SelectedProvider = Providers.FirstOrDefault(
                     item => item.Provider == provider,

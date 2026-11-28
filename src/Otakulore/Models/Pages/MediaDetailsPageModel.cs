@@ -1,4 +1,4 @@
-﻿using System.Collections.ObjectModel;
+using System.Collections.ObjectModel;
 using AniListNet;
 using AniListNet.Objects;
 using CommunityToolkit.Mvvm.ComponentModel;

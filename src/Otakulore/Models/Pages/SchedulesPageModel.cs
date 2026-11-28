@@ -1,4 +1,4 @@
-﻿using AniListNet;
+using AniListNet;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using Otakulore.Services;

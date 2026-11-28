@@ -1,4 +1,4 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.ComponentModel;
 using Otakulore.Providers;
 using Otakulore.Providers.Objects;
 using Otakulore.Utilities.Attributes;

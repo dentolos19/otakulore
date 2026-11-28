@@ -1,16 +1,15 @@
-# environment files
-.vs/
+*.suo
+*.user
+.DS_Store
+.env*
 .idea/
-
-# output files
+.playwright-cli/
+.tmp/
+.vs/
+Desktop.ini
+Thumbs.db
 bin/
 obj/
 
-# user files
-*.user
-*.suo
-
-# miscellaneous files
-.DS_Store
-Desktop.ini
-Thumbs.db
+!.env*.template
+!.gitkeep

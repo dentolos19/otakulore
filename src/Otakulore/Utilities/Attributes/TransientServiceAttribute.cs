@@ -1,3 +1,3 @@
-﻿namespace Otakulore.Utilities.Attributes;
+namespace Otakulore.Utilities.Attributes;
 
 public class TransientServiceAttribute : Attribute { }

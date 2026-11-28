@@ -1,4 +1,4 @@
-﻿using Otakulore.Utilities.Enumerations;
+using Otakulore.Utilities.Enumerations;
 
 namespace Otakulore.Utilities.Attributes;
 

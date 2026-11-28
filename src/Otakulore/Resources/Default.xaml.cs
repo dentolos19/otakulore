@@ -1,4 +1,4 @@
-﻿namespace Otakulore.Resources;
+namespace Otakulore.Resources;
 
 public partial class Default
 {

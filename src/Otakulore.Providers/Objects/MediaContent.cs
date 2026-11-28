@@ -1,4 +1,4 @@
-﻿namespace Otakulore.Providers.Objects;
+namespace Otakulore.Providers.Objects;
 
 public class MediaContent
 {

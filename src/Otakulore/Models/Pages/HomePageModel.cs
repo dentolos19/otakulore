@@ -1,4 +1,4 @@
-﻿using System.Collections.ObjectModel;
+using System.Collections.ObjectModel;
 using AniListNet.Objects;
 using AniListNet.Parameters;
 using CommunityToolkit.Mvvm.ComponentModel;
@@ -57,7 +57,8 @@ public partial class HomePageModel : BasePageModel
             PopularItems.Add(MediaItemModel.Map(item));
     }
 
-    [RelayCommand] private Task SeeMoreTrending()
+    [RelayCommand]
+    private Task SeeMoreTrending()
     {
         return MauiHelper.Navigate(
             typeof(SearchPage),
@@ -68,7 +69,8 @@ public partial class HomePageModel : BasePageModel
         );
     }
 
-    [RelayCommand] private Task SeeMoreFavorites()
+    [RelayCommand]
+    private Task SeeMoreFavorites()
     {
         return MauiHelper.Navigate(
             typeof(SearchPage),
@@ -79,7 +81,8 @@ public partial class HomePageModel : BasePageModel
         );
     }
 
-    [RelayCommand] private Task SeeMorePopular()
+    [RelayCommand]
+    private Task SeeMorePopular()
     {
         return MauiHelper.Navigate(
             typeof(SearchPage),

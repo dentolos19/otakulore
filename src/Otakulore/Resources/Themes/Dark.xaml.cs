@@ -1,4 +1,4 @@
-﻿namespace Otakulore.Resources.Themes;
+namespace Otakulore.Resources.Themes;
 
 public partial class Dark
 {

@@ -1,4 +1,4 @@
-﻿using Otakulore.Providers.Objects;
+using Otakulore.Providers.Objects;
 
 namespace Otakulore.Providers;
 

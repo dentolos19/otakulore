@@ -1,4 +1,4 @@
-﻿namespace Otakulore.Models;
+namespace Otakulore.Models;
 
 public class FlyoutItemModel
 {

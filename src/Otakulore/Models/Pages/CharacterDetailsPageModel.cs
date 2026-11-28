@@ -1,4 +1,4 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.ComponentModel;
 using Markdig;
 using Otakulore.Services;
 using Otakulore.Utilities.Attributes;

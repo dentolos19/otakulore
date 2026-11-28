@@ -1,3 +1,3 @@
-﻿namespace Otakulore.Utilities.Enumerations;
+namespace Otakulore.Utilities.Enumerations;
 
 public enum Theme { Dark, Green, Lavender }

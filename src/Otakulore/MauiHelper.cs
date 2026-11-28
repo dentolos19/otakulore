@@ -1,4 +1,4 @@
-﻿using System.Reflection;
+using System.Reflection;
 using Otakulore.Models;
 using Otakulore.Pages;
 using Otakulore.Utilities.Attributes;

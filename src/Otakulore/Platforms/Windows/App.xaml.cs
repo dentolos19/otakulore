@@ -1,4 +1,4 @@
-﻿namespace Otakulore.WinUI;
+namespace Otakulore.WinUI;
 
 public partial class App
 {

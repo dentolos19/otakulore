@@ -1,4 +1,4 @@
-﻿using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.ComponentModel;
 using Otakulore.Services;
 using Otakulore.Utilities.Attributes;
 
@@ -16,9 +16,9 @@ public partial class MainPageModel : BasePageModel
         DataService.Instance.Client.RateChanged += (_, args) => RateRemaining = args.RateRemaining;
 #if ANDROID
         var buildVersion = VersionTracking.CurrentBuild;
-        #if DEBUG
+#if DEBUG
         buildVersion = "Debug";
-        #endif
+#endif
         Version = $"{VersionTracking.CurrentVersion} ({buildVersion})";
 #else
         var version = VersionTracking.CurrentVersion;

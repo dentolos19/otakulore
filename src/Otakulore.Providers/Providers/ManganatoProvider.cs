@@ -1,4 +1,4 @@
-﻿using HtmlAgilityPack;
+using HtmlAgilityPack;
 using Otakulore.Providers.Objects;
 
 namespace Otakulore.Providers.Providers;

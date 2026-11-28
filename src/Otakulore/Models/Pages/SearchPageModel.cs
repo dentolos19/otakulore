@@ -1,4 +1,4 @@
-﻿using AniListNet;
+using AniListNet;
 using AniListNet.Parameters;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;

@@ -1,4 +1,4 @@
-﻿using AniListNet;
+using AniListNet;
 using Otakulore.Utilities.Attributes;
 
 namespace Otakulore.Services;
